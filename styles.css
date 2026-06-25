@@ -1,0 +1,100 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    width: 960px;
+    padding: 20px;
+    margin: 20px;
+}
+
+header {
+    max-width: 100%;
+    box-sizing: border-box;
+    float: left;
+    display: flex;
+    padding: 20px;
+    margin: 20px;
+    background-color: lightblue;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.header div {
+    width: 50%;
+}
+
+.page {
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+    margin: 20px;
+    background-color:beige;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.header-image {
+    width: 25%;
+    height: auto;
+    float: right;
+}
+
+nav {
+    max-width: 100%;
+    padding: 20px;
+    margin: 20px;
+}
+
+#navigation {
+    list-style-type: none;
+}
+
+#hobby-list {
+    list-style-type: none;
+}
+
+table {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+th, td {
+    border-bottom: 1px solid gray;
+    text-align: left;
+    padding: 4px;
+}
+
+#coursework-container {
+    display: flex;
+}
+
+#contact-list li {
+    list-style-type: none;
+}
+
+@media (max-width: 720px) {
+    body {
+        width: 100%;
+        margin: 0;
+    }
+
+    header {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .header-image {
+        width: 50%;
+        float: none;
+        align-items: center;
+    }
+
+    #coursework-container {
+        flex-direction: column;
+    }
+}
